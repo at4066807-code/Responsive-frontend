@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.main{
+    height: 60vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url(top-image.jpg); 
+    background-size: cover;
+    background-position: center;
+    
+}
+/* all header property */
+header{
+    display: flex;
+    height: 10vh;
+    width: 80vw;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+}
+/* all logo property */
+header .logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header .logo a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    font-size: 25px;
+}
+
+header .logo img{
+    width: 30px;
+}
+
+/* all right side property */
+header .right{
+    display: flex;
+    gap: 20px;
+}
+
+header .right a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    
+}
+
+/* all hero content property */
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 20vh;
+    height: 40vh;
+    color: white;
+}
+
+.hero button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero button:hover{
+    background-color: darkgreen;
+    transform: scale(1.05);
+}
+
+@media(max-width: 600px){
+    header .right #about{
+        display: none;
+    }
+     header .right #contact{
+        display: none;
+    }
+    .hero{
+        height: 10vh;
+        margin-top: 10vh;
+    }
+
+    .hero h1{
+        font-size: 18px;
+
+    }
+    .main{
+        height: 40vh;
+    }
+}
